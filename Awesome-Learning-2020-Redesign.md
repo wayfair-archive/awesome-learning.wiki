@@ -12,5 +12,7 @@ You can help out by picking up an issue on our [project board](https://github.co
 
 When doing engineering work, please refer to the UI Mockups. When you're done and ready to make a pull request, please point the pull request to the [`frontend_redesign_master`](https://github.com/wayfair/awesome-learning/tree/frontend_redesign_master) branch.
 
+New JavaScript code should have unit tests; work that modifies existing code should make sure that existing tests pass, or that new tests are added if new conditions or logical branches are introduced.
+
 ## UI Mockups (Work in Progress)
 https://www.figma.com/file/Q2AvwPeBaAZWhnP9fYNBiW/Awesome-Learning-Redesign?node-id=18%3A0
