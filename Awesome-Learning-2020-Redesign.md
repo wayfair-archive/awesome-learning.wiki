@@ -6,5 +6,9 @@ Awesome Learning has had the same theme since our initial launch in 2018. We str
 
 We plan on redesigning all aspects of our interactions, from our landing to course catalog, to individual lesson pages and quizzes.
 
+## How can I get involved?
+
+You can help out by picking up an issue on our [project board](https://github.com/wayfair/awesome-learning/projects/1).
+
 ## UI Mockups (Work in Progress)
 https://www.figma.com/file/Q2AvwPeBaAZWhnP9fYNBiW/Awesome-Learning-Redesign?node-id=18%3A0
