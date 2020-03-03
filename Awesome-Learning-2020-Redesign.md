@@ -10,5 +10,12 @@ When doing engineering work, please refer to the UI Mockups. When you're done an
 
 New JavaScript code should have unit tests; work that modifies existing code should make sure that existing tests pass, or that new tests are added if new conditions or logical branches are introduced.
 
+## Storybook
+
+We use Storybook to collect our visual components and showcase their different variations, utilities, and more. When writing new components, or updating existing components, please update or create the associated Storybook.
+
+* [Example Awesome Learning Story](https://github.com/wayfair/awesome-learning/blob/master/src/components/shared/StyledLink/StyledLink.stories.js)
+* [Documentation on Storybook Knobs](https://github.com/storybookjs/storybook/tree/master/addons/knobs)
+
 ## UI Mockups (Work in Progress)
 https://www.figma.com/file/Q2AvwPeBaAZWhnP9fYNBiW/Awesome-Learning-Redesign?node-id=18%3A0
