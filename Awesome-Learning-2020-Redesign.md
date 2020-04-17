@@ -4,7 +4,7 @@ Awesome Learning has had the same theme since our initial launch in 2018. We str
 
 ## Contributor's Guide
 
-You can help out by picking up an issue on our [project board](https://github.com/wayfair/awesome-learning/projects/1).
+You can help out by picking up an issue on our [project board](https://github.com/wayfair/awesome-learning/projects/1). If you see an issue you'd like to work on, please comment on it, and a team member will assign you the issue if it isn't already assigned!
 
 When doing engineering work, please refer to the UI Mockups. When you're done and ready to make a pull request, please point the pull request to the [`frontend_redesign_master`](https://github.com/wayfair/awesome-learning/tree/frontend_redesign_master) branch.
 
